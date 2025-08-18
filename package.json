@@ -1,0 +1,28 @@
+{
+  "name": "weather",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+ 
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-picker/picker": "^2.11.1",
+    "expo": "~53.0.20",
+    "expo-router": "^5.1.4",
+    "expo-status-bar": "~2.2.3",
+    "prop-types": "^15.8.1",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-picker-select": "^9.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.0.10",
+    "typescript": "~5.8.3"
+  },
+  "private": true
+}

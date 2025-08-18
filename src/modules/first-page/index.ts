@@ -1,0 +1,1 @@
+export { WelcomePage } from "./first-page";
